@@ -45,10 +45,12 @@ public class CalculadoraDeMediaEscolar {
     }
     public void calcularAprovacao(){
 
-        if (mediaFinal >= 5.0){
+        if (mediaFinal >= 5.0) {
             aprovacao = "Aprovado(a)!";
-        } else {
+        } else if (mediaFinal < 3.0) {
             aprovacao = "Reprovado";
+        } else {
+            aprovacao = "de Recuperação";
         }
         mostrarAprovacao();
     }
